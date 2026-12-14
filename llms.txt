@@ -1,0 +1,11 @@
+# NumberChecker WhatsApp Real-time Checker
+
+Real-time describes when the check runs. NumberChecker still processes a file asynchronously and delivers the results as a CSV.
+
+- Product: https://numberchecker.ai/products/whatsapp-realtime-checker
+- API documentation: https://docs.numberchecker.ai/whatsapp-advanced-checker
+- CSV header: number,activated
+- Sample data: fictional
+- Results expire 60 days after task creation.
+
+The [standard checker](https://github.com/numberchecker-ai/whatsapp-checker-api) and Real-time Checker use the same two export column names. Keep the product name and task ID alongside the downloaded file so you can tell the exports apart.
